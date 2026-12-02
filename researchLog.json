@@ -1,6 +1,12 @@
 {
 	"entry": [
 		{
+			"date": "2026-12-01",
+			"item": [
+				"AI weather models: arxiv.org/pdf/2609.03582"
+			]
+		},
+		{
 			"date": "2026-11-30",
 			"item": [
 				"measuring AI slop in text: arxiv.org/pdf/2509.19163"

@@ -1,6 +1,12 @@
 {
 	"entry": [
 		{
+			"date": "2026-12-02",
+			"item": [
+				"LitBench: aclanthology.org/2026.eacl-long.362.pdf"
+			]
+		},
+		{
 			"date": "2026-12-01",
 			"item": [
 				"AI weather models: arxiv.org/pdf/2609.03582"

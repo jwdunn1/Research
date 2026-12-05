@@ -1,6 +1,12 @@
 {
 	"entry": [
 		{
+			"date": "2026-12-04",
+			"item": [
+				"convergence: arxiv.org/pdf/2610.39302"
+			]
+		},
+		{
 			"date": "2026-12-02",
 			"item": [
 				"LitBench: aclanthology.org/2026.eacl-long.362.pdf"

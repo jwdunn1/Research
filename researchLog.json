@@ -1,6 +1,12 @@
 {
 	"entry": [
 		{
+			"date": "2026-12-08",
+			"item": [
+				"AI safety: arxiv.org/pdf/2612.11547"
+			]
+		},
+		{
 			"date": "2026-12-07",
 			"item": [
 				"performant alternatives: chrome.dev/css-wrapped-2026"

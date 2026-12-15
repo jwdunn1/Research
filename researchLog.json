@@ -1,6 +1,12 @@
 {
 	"entry": [
 		{
+			"date": "2026-12-14",
+			"item": [
+				"official atomic clock time: time.is"
+			]
+		},
+		{
 			"date": "2026-12-13",
 			"item": [
 				"urban fire safety: arxiv.org/pdf/2612.17353"

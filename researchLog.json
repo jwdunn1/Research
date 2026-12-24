@@ -1,6 +1,13 @@
 {
 	"entry": [
 		{
+			"date": "2026-12-23",
+			"item": [
+				"agent readiness: arxiv.org/pdf/2609.35789",
+				"API/GUI convergence: arxiv.org/pdf/2503.11069"
+			]
+		},
+		{
 			"date": "2026-12-22",
 			"item": [
 				"rethinking world models: arxiv.org/pdf/2612.35533"
